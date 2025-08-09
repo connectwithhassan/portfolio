@@ -1,0 +1,241 @@
+@font-face {
+  font-family: 'DS Digital';
+  src: url('./assets/fonts/ds_digital/DS-DIGI.TTF') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'DS Digital';
+  src: url('./assets/fonts/ds_digital/DS-DIGIB.TTF') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'DS Digital';
+  src: url('./assets/fonts/ds_digital/DS-DIGII.TTF') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'DS Digital';
+  src: url('./assets/fonts/ds_digital/DS-DIGIT.TTF') format('truetype');
+  font-weight: bold;
+  font-style: italic;
+}
+
+:root {
+  font-family: 'DS Digital', 'Roboto', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+
+  color-scheme: light dark;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-weight: 500;
+  font-family: 'DS Digital', 'Roboto', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background:  s;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dark main {
+  background: #1f2937; /* dark slate */
+  color: #d1d5db; /* light gray */
+  box-shadow: 0 8px 24px rgba(0,0,0,0.8);
+}
+
+section {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background: #f0f4ff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+  transition: background 0.3s ease;
+}
+
+.dark section {
+  background: #374151; /* dark gray */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.7);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.5em;
+  color: var(--text-color);
+}
+
+p, span, li, a, button {
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+a {
+  font-weight: 600;
+  color: var(--link-color);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+a:hover {
+  color: var(--link-hover-color);
+  text-decoration: underline;
+}
+
+button {
+  border-radius: 8px;
+  border: none;
+  padding: 0.75em 1.5em;
+  font-size: 1em;
+  font-weight: 600;
+  font-family: inherit;
+  background-color: var(--button-bg-color);
+  color: var(--button-text-color);
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+button:hover {
+  background-color: #e0e0e0;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+section {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background: #f0f4ff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+  transition: background 0.3s ease;
+}
+
+section:hover {
+  background: var(--section-hover-bg-color);
+}
+
+/* Neon green glow effect for profile image */
+.profile-image {
+  border-radius: 50%;
+  border: 3px solid var(--neon-green);
+  box-shadow: 0 0 10px var(--neon-green), 0 0 20px var(--neon-green), 0 0 30px var(--neon-green);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Light mode variables */
+@media (prefers-color-scheme: light) {
+  :root {
+    --text-color: #222222; /* dark text for readability */
+    --bg-color: #ffffff; /* white background */
+    --main-bg-color: #ffffff; /* white */
+    --section-bg-color: #ffffff; /* white */
+  --section-hover-bg-color: #e0e0e0; /* darker shade of white */
+  --nav-bg-color: #ffffff; /* white nav background */
+  --nav-text-color: #222222; /* dark nav text */
+  --link-color: #a8ff2e; /* neon green */
+  --link-hover-color: #7db87d; /* lighter green */
+  --button-bg-color: #a8ff2e; /* neon green */
+  --button-hover-bg-color: #dcdcdc; /* changed to darker white */
+  --button-text-color: #000000; /* black text on buttons */
+    --neon-green: #a8ff2e;
+    --shadow-color: rgba(168, 255, 46, 0.5); /* neon green shadow */
+  }
+}
+
+/* Dark mode variables */
+.dark {
+  --bg-color: #000000; /* black background */
+  --text-color: #a8ff2e; /* neon green text */
+  --neon-green: #39ff14; /* neon green secondary color */
+  --main-bg-color: #0b1a0b; /* very dark green background */
+  --dark-main-bg-color: #0b1a0b;
+  --dark-main-text-color: #a8ff2e;
+  --section-bg-color: #112211; /* dark green */
+  --dark-section-bg-color: #112211;
+  --section-hover-bg-color: #1a331a; /* lighter dark green */
+  --nav-bg-color: #000000; /* black nav background */
+  --nav-text-color: #a8ff2e; /* neon green nav text */
+  --link-color: #a8ff2e; /* neon green */
+  --link-hover-color: #7db87d; /* lighter green */
+  --button-bg-color: #39ff14; /* neon green */
+  --button-hover-bg-color: #7db87d; /* lighter green */
+  --button-text-color: #000000;
+  --shadow-color: rgba(57, 255, 20, 0.5); /* neon green shadow */
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+/* Revert nav styles to original dark mode styling */
+nav {
+  background-color: var(--nav-bg-color);
+  color: var(--nav-text-color);
+}
+
+a:hover {
+  color: var(--link-hover-color);
+}
+
+.whatsapp-pill-btn {
+  background-color: var(--button-bg-color);
+}
+
+.whatsapp-pill-btn:hover {
+  background-color: var(--button-hover-bg-color);
+}
+
+@media (prefers-color-scheme: light) {
+  #contact ul a {
+    color: #4a4a4a; /* darker gray for contact links in light mode */
+    transition: color 0.3s ease;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  #contact ul a {
+    color: #a8ff2e; /* light gray for contact links in dark mode */
+    transition: color 0.3s ease;
+  }
+  #contact ul a svg {
+    color: #a8ff2e; /* neon green for icons in dark mode */
+    transition: color 0.3s ease;
+  }
+}
+@media (prefers-color-scheme: light) {
+  #contact ul a svg {
+    color: var(--text-color); /* same as text color in light mode */
+    transition: color 0.3s ease;
+    fill: currentColor !important;
+    stroke: currentColor !important;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  #contact ul a svg {
+    color: #a8ff2e; /* neon green for icons in dark mode */
+    transition: color 0.3s ease;
+    fill: currentColor !important;
+    stroke: currentColor !important;
+  }
+}
